@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0a0f">
+<meta name="color-scheme" content="dark">
+<title>Privacidad: Atenti, Morfi y Copias del servidor | brolio.dev</title>
+<meta name="description" content="Qué datos usan Atenti, Morfi y Copias del servidor, tres aplicaciones de uso familiar, y para qué.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90' fill='%2364ffda'%3E%7B%7D%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root { --bg: #0a0a0f; --text: #e8e6e3; --soft: #a3a1ab; --accent: #64ffda; --line: rgba(255, 255, 255, 0.08); }
+html { background: var(--bg); }
+body { background: var(--bg); color: var(--text); font: 18px/1.65 'Source Serif 4', Georgia, serif; -webkit-font-smoothing: antialiased; }
+main { max-width: 680px; margin: 0 auto; padding: 60px 24px 80px; }
+h1 { font-size: 2.1rem; line-height: 1.2; font-weight: 600; }
+h2 { font-size: 1.4rem; line-height: 1.3; font-weight: 600; margin-top: 2.6rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
+p, ul { margin-top: 0.9rem; }
+ul { padding-left: 1.2rem; }
+li { margin-top: 0.45rem; }
+a { color: var(--accent); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.fecha { font: 0.8rem 'JetBrains Mono', monospace; color: var(--soft); }
+nav { margin-top: 3rem; font: 0.8rem 'JetBrains Mono', monospace; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacidad</h1>
+  <p class="fecha">Última actualización: 24 de diciembre de 2026</p>
+  <p>Esta página explica qué datos usan tres aplicaciones que hice para mi casa: <strong>Atenti</strong>, una agenda familiar con avisos; <strong>Morfi</strong>, que planifica las comidas y las compras; y <strong>Copias del servidor</strong>, que guarda copias de seguridad de las otras dos.</p>
+  <p>Son de uso familiar. Solo entran las cuentas de Google que autoricé una por una; a cualquier otra se le niega el acceso. La lista de correos autorizados está en la configuración del servidor.</p>
+  <p>No vendo datos, no los uso para publicidad y no hay herramientas de seguimiento.</p>
+
+  <h2>Atenti</h2>
+  <p>De tu cuenta de Google usa:</p>
+  <ul>
+    <li><strong>Tu correo</strong>, para comprobar que estás autorizado. Atenti conserva un identificador de tu cuenta y una huella del correo que no permite leerlo.</li>
+    <li><strong>Google Calendar</strong>, solo si lo conectás. Crea un calendario propio llamado "Atenti" y escribe únicamente ahí: el título, el lugar, el horario y para quién es cada evento. Lo ve también quien tenga acceso a ese calendario. De los demás, lee los eventos de los que vos elijas y nunca los modifica. Para que puedas elegir, lee y guarda la lista de tus calendarios con sus nombres e identificadores; el del principal es tu dirección de correo.</li>
+  </ul>
+  <p>Guarda los nombres que cargues, los eventos con su horario, lugar y personas, los avisos y los navegadores donde los activaste. El permiso de Google se guarda cifrado. Una cookie mantiene tu sesión abierta y vence a los 180 días sin uso.</p>
+  <p>Los eventos que marcaste como privados en Google aparecen como "Ocupado": se guarda el horario, pero no el título, el lugar ni la descripción. Si lo marcás después de que Atenti lo leyó, el texto anterior puede seguir en las copias de seguridad hasta que se borren. Si el mismo evento está en el calendario de otra persona conectada y ahí no es privado, se ve completo.</p>
+  <p>Para avisarte usa el servicio de notificaciones de tu navegador, que en Chrome es de Google. El aviso le llega vacío: ese servicio sabe cuándo se manda uno, pero no qué dice. Tu celular guarda los avisos de los próximos días por si no hay conexión.</p>
+  <p>Si cargás un evento con una frase, el texto se envía a Z.ai, que lo interpreta con un modelo de inteligencia artificial. Antes, Atenti reemplaza los nombres y apodos de la casa que reconoce; alguno puede pasar, por ejemplo si el dictado lo escribió distinto o si también es una palabra común. Otros nombres y los lugares que menciones sí se envían. La frase se guarda cifrada hasta que guardás el evento, o unos 15 minutos. Si dictás, el navegador puede enviar el audio a su propio servicio de reconocimiento de voz; en Chrome, a Google.</p>
+  <p><strong>Lo que se lee de Google Calendar nunca se envía a Z.ai.</strong></p>
+
+  <h2>Morfi</h2>
+  <p>De tu cuenta de Google usa <strong>tu correo</strong>, para comprobar que estás autorizado, y un identificador de la cuenta. En su base guarda ese identificador, una huella del correo que no permite leerlo y el nombre que escribas al entrar.</p>
+  <p>Guarda las comidas de la semana y las propuestas, las recetas que genera el modelo, los lugares donde se pide comida con sus menús y precios, las costumbres y preferencias de la casa, y la lista de compras con quién tildó cada cosa y cuándo. También guarda las sesiones abiertas, que vencen a los 180 días sin uso, los pedidos al modelo con la cuenta que los hizo, y un registro de uso y costo sin su contenido. En el celular quedan una cookie de sesión y una copia de la lista para verla sin señal.</p>
+  <p>Si cargás la foto o el texto de un menú, se envía a Z.ai tal como lo cargaste, con lo que figure ahí, como el nombre o el teléfono del local. Si pedís ideas, se envía lo que escribiste, la cantidad de porciones y nombres de recetas parecidas. Si pedís ideas para la semana, se envían los días y horarios libres, el tiempo para cocinar, las porciones y los platos de esa semana y de las dos anteriores. Morfi no agrega nombres de personas, correos ni los lugares que cargaste.</p>
+  <p>La foto deja de estar disponible en Morfi cuando termina de leerse o si la lectura falla, pero pueden quedar restos en la base de datos y en las copias de seguridad.</p>
+
+  <h2>Copias del servidor</h2>
+  <p>Una vez por día sube una copia de seguridad de Atenti y Morfi al Google Drive de su dueño. Se cifra antes de salir del servidor. Su permiso solo alcanza a los archivos que ella misma creó: no puede ver nada más de ese Drive.</p>
+
+  <h2>Dónde están los datos y cuánto duran las copias</h2>
+  <p>Los datos están en un servidor alquilado a DigitalOcean, en Estados Unidos. Además hay copias de seguridad:</p>
+  <ul>
+    <li><strong>En Google Drive</strong>, cifradas. Se borran a los 30 días, mientras las copias diarias sigan funcionando.</li>
+    <li><strong>En el servidor</strong>, sin cifrar: las últimas 14 de cada aplicación.</li>
+    <li><strong>En DigitalOcean</strong>: una copia semanal del servidor completo, que se conserva 28 días.</li>
+  </ul>
+  <p>El servidor también guarda registros técnicos durante algunas semanas. Pueden incluir direcciones IP y, si algo falla en Morfi, nombres de platos o parte de una respuesta de Z.ai.</p>
+  <p>Google, Z.ai y DigitalOcean tratan lo que reciben según sus propias políticas. El uso de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
+
+  <h2>Quitar el permiso o borrar tus datos</h2>
+  <ul>
+    <li><strong>Desconectar Google Calendar desde Atenti</strong> borra el permiso, la lista de tus calendarios y los eventos traídos de ellos. Los eventos de Atenti quedan, también en Google.</li>
+    <li><strong>Quitar el acceso desde <a href="https://myaccount.google.com/connections">tu cuenta de Google</a></strong> corta la lectura, pero no borra lo que ya está guardado ni cierra las sesiones abiertas. Para salir, usá la opción de salir de cada aplicación.</li>
+    <li><strong>Para que borre tus datos</strong>, escribime a <a href="mailto:privacidad@brolio.dev">privacidad@brolio.dev</a>. Lo que esté en las copias de seguridad desaparece cuando esas copias vencen.</li>
+  </ul>
+
+  <nav><a href="/">← brolio.dev</a></nav>
+</main>
+</body>
+</html>
