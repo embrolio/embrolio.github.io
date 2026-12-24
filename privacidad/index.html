@@ -50,9 +50,9 @@ nav { margin-top: 3rem; font: 0.8rem 'JetBrains Mono', monospace; }
 
   <h2>Morfi</h2>
   <p>De tu cuenta de Google usa <strong>tu correo</strong>, para comprobar que estás autorizado, y un identificador de la cuenta. En su base guarda ese identificador, una huella del correo que no permite leerlo y el nombre que escribas al entrar.</p>
-  <p>Guarda las comidas de la semana y las propuestas, las recetas que genera el modelo, los lugares donde se pide comida con sus menús y precios, las costumbres y preferencias de la casa, y la lista de compras con quién tildó cada cosa y cuándo. También guarda las sesiones abiertas, que vencen a los 180 días sin uso, los pedidos al modelo con la cuenta que los hizo, y un registro de uso y costo sin su contenido. En el celular quedan una cookie de sesión y una copia de la lista para verla sin señal.</p>
+  <p>Guarda las comidas de la semana y las propuestas, las recetas que genera el modelo, los lugares donde se pide comida con sus menús y precios, las costumbres y preferencias de la casa, y la lista de compras con quién tildó cada cosa y cuándo. También guarda las sesiones abiertas, que vencen a los 180 días sin uso, los pedidos al modelo con la cuenta que los hizo, que se borran a los 7 días, y un registro de uso y costo sin su contenido. En el celular quedan una cookie de sesión y una copia de la lista para verla sin señal.</p>
   <p>Si cargás la foto o el texto de un menú, se envía a Z.ai tal como lo cargaste, con lo que figure ahí, como el nombre o el teléfono del local. Si pedís ideas, se envía lo que escribiste, la cantidad de porciones y nombres de recetas parecidas. Si pedís ideas para la semana, se envían los días y horarios libres, el tiempo para cocinar, las porciones y los platos de esa semana y de las dos anteriores. Morfi no agrega nombres de personas, correos ni los lugares que cargaste.</p>
-  <p>La foto deja de estar disponible en Morfi cuando termina de leerse o si la lectura falla, pero pueden quedar restos en la base de datos y en las copias de seguridad.</p>
+  <p>La foto o el texto de un menú se usa solo mientras se lee, y no se guarda en la base de Morfi ni en las copias de seguridad.</p>
 
   <h2>Copias del servidor</h2>
   <p>Una vez por día sube una copia de seguridad de Atenti y Morfi al Google Drive de su dueño. Se cifra antes de salir del servidor. Su permiso solo alcanza a los archivos que ella misma creó: no puede ver nada más de ese Drive.</p>
@@ -64,6 +64,7 @@ nav { margin-top: 3rem; font: 0.8rem 'JetBrains Mono', monospace; }
     <li><strong>En el servidor</strong>, sin cifrar: las últimas 14 de cada aplicación.</li>
     <li><strong>En DigitalOcean</strong>: una copia semanal del servidor completo, que se conserva 28 días.</li>
   </ul>
+  <p>Al restaurar una copia o mudar las aplicaciones, la base anterior se conserva alrededor de una semana.</p>
   <p>El servidor también guarda registros técnicos durante algunas semanas. Pueden incluir direcciones IP y, si algo falla en Morfi, nombres de platos o parte de una respuesta de Z.ai.</p>
   <p>Google, Z.ai y DigitalOcean tratan lo que reciben según sus propias políticas. El uso de la información recibida de las API de Google cumple la <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Datos del Usuario de los Servicios de API de Google</a>, incluidos los requisitos de uso limitado.</p>
 
